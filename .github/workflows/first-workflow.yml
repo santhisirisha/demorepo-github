@@ -1,0 +1,23 @@
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello again from GitHub Actions!"
+
+      - name: Show Current Date
+        run: date
+
+      - name: Show Repository
+        run: echo "Repository is $GITHUB_REPOSITORY"
+
+      - name: Show Current Branch
+        run: echo "Branch is $GITHUB_REF_NAME"
